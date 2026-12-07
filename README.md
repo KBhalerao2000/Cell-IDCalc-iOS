@@ -8,6 +8,7 @@ You will need the latest version of Xcode to build and sign the application with
 
 If the app is signed using a free (non-developer) Apple account, you will need to rebuild and reinstall it on your device every seven days.
 
+You will need: 
 
 Any iPhone or iPad running iOS 27 or iPadOS 27
 
