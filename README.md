@@ -1,4 +1,5 @@
 Cell ID Calculator for iOS
+
 A simple iOS calculator that helps deduce eNB, gNB, and Sector IDs for 4G and 5G networks. It fills gaps in the iOS 27 Field Test app by calculating this information directly from the Cell ID.
 
 Simply press and hold the Cell ID in Field Test to copy it, then paste it into this app. A convenient Paste button is included, along with a button to show or hide the keyboard.
